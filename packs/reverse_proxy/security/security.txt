@@ -2,15 +2,15 @@
 Hash: SHA512
 
 Contact: https://github.com/orgs/cloud-skeleton/discussions
-Expires: 2026-12-01T00:00:00.000Z
+Expires: 2027-01-01T00:00:00.000Z
 Encryption: https://raw.githubusercontent.com/cloud-skeleton/packs-registry/refs/heads/main/packs/reverse_proxy/security/info@cloudskeleton.eu.public.asc
 Preferred-Languages: en, lt
 -----BEGIN PGP SIGNATURE-----
 
-iMAFARYKAEAiIQVh5jxzhbHAz74iprhYs7geiZjowU+ugqnIkYjC73N0AQUCaua2
-dxYcaW5mb0BjbG91ZHNrZWxldG9uLmV1AAComQHI0/YHNcvHu943ccui3o+3hv5R
-g0hTWv9NdiCArnZXGmQ6KPyTbSENDse93jM2syfOfU4chEfnLlGAAciakQSkKAae
-6ScEftQy7x0NdvTOT7vqegvSmHOScxln4juLEOE8hv8ossUv/05vnSF8k9rAvu3F
-JAA=
-=xB0Q
+iMAFARYKAEAiIQXuJvBemplPn+olwsgfSprYqHTqxc2mbb1dGCQYFbRWFwUCaw7O
+SBYcaW5mb0BjbG91ZHNrZWxldG9uLmV1AACYBwHIywp3PTdQgG+85QwKMB/gEADR
+uQYY62I+ruvyjxjJRFuXh1dtVjQOv45PLBL/GotFT5d5KDmtds6AAcY7BPpSW836
+Iu7SegdJDRBOU5ke7Ka7kiVdLX/EgA/yZfoTZkFGO44WR3nMr+rzw2PLhcNgUx2Q
+IQA=
+=HPJN
 -----END PGP SIGNATURE-----
