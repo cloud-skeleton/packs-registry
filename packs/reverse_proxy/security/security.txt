@@ -2,15 +2,15 @@
 Hash: SHA512
 
 Contact: https://github.com/orgs/cloud-skeleton/discussions
-Expires: 2027-01-01T00:00:00.000Z
+Expires: 2027-02-01T00:00:00.000Z
 Encryption: https://raw.githubusercontent.com/cloud-skeleton/packs-registry/refs/heads/main/packs/reverse_proxy/security/info@cloudskeleton.eu.public.asc
 Preferred-Languages: en, lt
 -----BEGIN PGP SIGNATURE-----
 
-iMAFARYKAEAiIQXuJvBemplPn+olwsgfSprYqHTqxc2mbb1dGCQYFbRWFwUCaw7O
-SBYcaW5mb0BjbG91ZHNrZWxldG9uLmV1AACYBwHIywp3PTdQgG+85QwKMB/gEADR
-uQYY62I+ruvyjxjJRFuXh1dtVjQOv45PLBL/GotFT5d5KDmtds6AAcY7BPpSW836
-Iu7SegdJDRBOU5ke7Ka7kiVdLX/EgA/yZfoTZkFGO44WR3nMr+rzw2PLhcNgUx2Q
-IQA=
-=HPJN
+iMAFARYKAEAiIQWin8tbphP3n5Dd/zRA34YsHeb4/aeI+9pnSB2B3jf/yQUCazcy
+PxYcaW5mb0BjbG91ZHNrZWxldG9uLmV1AACQkgHGJL1YlA8vYhA6EAxJs5LnS8Wu
+wotUhU3p++Rqg8SCyhb5GPF8a3NVd4IJVlJcSiCkyijSYY10pz6AAcdIOhUqAyjl
+w9nAK/JFF3PfvGxFjU+sFQmFIMHP2PRCbXSDyB4s+G5AwTtP1ZR7B/0dRBLeufZC
+DwA=
+=zNRZ
 -----END PGP SIGNATURE-----
